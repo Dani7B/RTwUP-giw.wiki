@@ -27,10 +27,10 @@ Then, like what you did before with the Twitter4J dependency, add the Storm depe
    
     <dependencies>   
       <dependency>
-	<groupId>org.apache.storm</groupId>
-    	   <artifactId>storm-core</artifactId>
-	   <version>2.3.0</version>
-	   <scope>provided</scope>
+         <groupId>org.apache.storm</groupId>
+         <artifactId>storm-core</artifactId>
+         <version>2.3.0</version>
+         <scope>provided</scope>
       </dependency>   
     </dependencies>   
 
