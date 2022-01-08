@@ -1,4 +1,4 @@
-Welcome to the RTwUP-giw wiki!
+Welcome to the RTwUP wiki!
 
 ***
 
