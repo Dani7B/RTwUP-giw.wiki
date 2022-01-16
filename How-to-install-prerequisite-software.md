@@ -46,4 +46,4 @@ To start the environment you should run the following commands:
 `./bin/storm supervisor`   
 `./bin/storm ui`  
 
-Visit the UI at "http://localhost:8081" to make sure everything runs smoothly.
+Visit the UI at "http://localhost:8081" to make sure everything runs smoothly. To terminate Apache Storm, just kill the running processes.
